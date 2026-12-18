@@ -38,7 +38,7 @@ if uploaded_file is not None:
     pred_class = class_names[np.argmax(probs)]
     confidence = np.max(probs) * 100
 
-    st.text(probs)
+   
     # Get indices of top 3 predictions
 
     #predictions.shape = (1, 10),probs = predictions[0],probs.shape = (10,) .... 1=image , 10= proabailties
